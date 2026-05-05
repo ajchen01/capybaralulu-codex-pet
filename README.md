@@ -2,6 +2,10 @@
 
 CapybaraLuLu is a cheerful round yellow capybara-like chibi Codex pet with a large orange muzzle, a tiny fruit on its head, and a playful school-bag running animation.
 
+## Preview
+
+![CapybaraLuLu animated preview](capybaralulu-preview.gif)
+
 ## Package Contents
 
 - `pet.json`
@@ -9,6 +13,7 @@ CapybaraLuLu is a cheerful round yellow capybara-like chibi Codex pet with a lar
 
 Optional preview files included alongside the package in this workspace:
 
+- `capybaralulu-preview.gif`
 - `contact-sheet.png`
 
 ## Metadata
